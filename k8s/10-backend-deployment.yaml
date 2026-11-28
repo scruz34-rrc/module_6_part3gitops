@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/feranmi-ige/module_6_part3-backend:latest
+          image: ghcr.io/scruz34-rrc/module_6_part3-backend:4d269cdadf0a76a932daf300fb56c79c4154fdf9
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
